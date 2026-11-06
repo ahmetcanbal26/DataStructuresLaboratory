@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1793952752 source:c:\users\monster can\desktop\data_structures_lab\data_lab\main.cpp
+	<iostream>
+	<stack>
+	<string>
+
